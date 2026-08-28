@@ -294,18 +294,3 @@ When reporting a failure, collect:
 - the current editor log under `<Project>/Saved/Logs/`.
 
 For ray-tracing geometry costs, Unreal commands such as `D3D12.DumpRayTracingGeometries` can provide allocation evidence. They may produce substantial log output, so use them briefly in the reproduction scene.
-
-### Documentation and validation scope
-
-- This guide describes features implemented by the local 1.3.0 source.
-- [VALIDATION_REPORT_1.3.0.md](VALIDATION_REPORT_1.3.0.md) records build and automation validation scope.
-- [TEST_REPORT.md](TEST_REPORT.md) is the historical 1.2.0 report.
-- Compatibility notes follow Epic's [Path Tracer](https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine) and [Ray Tracing Performance Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/ray-tracing-performance-guide-in-unreal-engine); experimental behavior may change between minor engine releases.
-
-## 17. Uninstall
-
-1. Close Unreal Editor.
-2. Delete `<Project>/Plugins/PathTracingQuickRender/`.
-3. If the project no longer uses Path Tracing, manually restore the project's Hardware Ray Tracing, Path Tracing, and Compute Skin Cache settings as appropriate.
-
-The plugin creates no persistent assets under `/Game`. Output remains under `Saved` and can be removed separately.
