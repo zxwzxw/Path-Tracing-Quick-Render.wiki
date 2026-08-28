@@ -290,17 +290,3 @@ Epic 的支持列表不是所有引擎功能的完整清单。跨 UE 5.6、5.7�
 
 诊断实例和光追几何成本时可使用 UE 的 GPU/光追分析命令，例如 `D3D12.DumpRayTracingGeometries`。这些命令可能输出大量日志，建议只在复现场景中短时使用。
 
-## 16. 文档与验证范围
-
-- 本指南描述当前 1.3.0 本地源码已实现的功能。
-- [VALIDATION_REPORT_1.3.0.md](VALIDATION_REPORT_1.3.0.md) 记录编译和自动化验证范围。
-- [TEST_REPORT.md](TEST_REPORT.md) 是历史 1.2.0 报告，不应覆盖当前行为。
-- 兼容性说明参考 Epic 的 [Path Tracer](https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine) 和 [Ray Tracing Performance Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/ray-tracing-performance-guide-in-unreal-engine)；引擎实验功能可能随小版本变化。
-
-## 17. 卸载
-
-1. 关闭 Unreal Editor。
-2. 删除 `项目/Plugins/PathTracingQuickRender/`。
-3. 如项目不再使用 Path Tracing，可自行恢复项目的 Ray Tracing、Path Tracing 和 Skin Cache 设置。
-
-插件不会在 `/Game` 中创建持久资产，输出图片保留在 `Saved` 目录中，可按需删除。
